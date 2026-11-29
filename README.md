@@ -46,9 +46,9 @@ Billing and collection were reported from a 17-page Power BI file built on about
 
 ![Picking companies and clicking a donut slice: every chart follows](docs/images/demo.gif)
 
-**90-second walkthrough**, narrated (turn the sound on):
+**100-second walkthrough**, narrated and captioned (turn the sound on):
 
-https://github.com/user-attachments/assets/4df2bca0-92d9-478a-933b-6c24b2aebd65
+https://github.com/user-attachments/assets/9de74dac-d6d9-46bd-9af9-6f40263d2b87
 
 ### What it shows
 
