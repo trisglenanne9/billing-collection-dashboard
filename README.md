@@ -46,9 +46,9 @@ Billing and collection were reported from a 17-page Power BI file built on about
 
 ![Picking companies and clicking a donut slice: every chart follows](docs/images/demo.gif)
 
-**100-second walkthrough**, narrated and captioned (turn the sound on):
+**Two-minute walkthrough**, narrated and captioned (turn the sound on): where the data comes from, a live refresh from Excel, then the dashboard itself.
 
-https://github.com/user-attachments/assets/9de74dac-d6d9-46bd-9af9-6f40263d2b87
+https://github.com/user-attachments/assets/bef48c3a-f6b2-4e0b-983b-eeef1fb2dc7f
 
 ### What it shows
 
