@@ -138,4 +138,4 @@ The developer view (every Azure service, the data layer, the security model, the
 
 ## Made by
 
-**trisglenanne9**
+**Christine Lee**
