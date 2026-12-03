@@ -4,10 +4,10 @@
 
 ## 1. Who uses it and for what
 
-The firm's leadership: the COO and the heads of Tax & Audit, Accounting, Business Advisory and Company Secretarial. They use it to:
+The firm's leadership team. They use it to:
 
 - see whether billing is on budget this month and year to date, and against last year;
-- see whether growth comes from new engagements (**NewNew**) or existing clients (**Recurring**);
+- see whether growth comes from new engagements (**New Business**) or existing clients (**Recurring**);
 - decide which debtors to chase, which to pass to a collector, and which to write down;
 - record what was decided about a number, and follow it up until it is closed.
 
@@ -26,9 +26,9 @@ The firm's leadership: the COO and the heads of Tax & Audit, Accounting, Busines
 ### Controls on every tab
 
 - **Year** and **Months**: pick a year, then one or more months (or *All months*).
-- **Entity chips**: one chip per entity, plus *AE Team* (a team that works across entities) and a preset that combines two entities. *Select all / Deselect all* at the end.
+- **Entity chips**: one chip per entity, plus *Shared Team* (a team that works across entities) and a preset that combines two entities. *Select all / Deselect all* at the end.
 - **The banner**: *Actual Billing YTD vs Budget*, with the % achieved and *Short by* (red) or *Exceed by* (green).
-- **The tile**: Quote valid, Budgeted NewNew for the year, the *Billed* gauge, Total Collection, Under Collection Target, the collection gauge (what has been collected out of the aging balance, with the target as a red tick) and DSO.
+- **The tile**: Quote valid, Budgeted New Business for the year, the *Billed* gauge, Total Collection, Under Collection Target, the collection gauge (what has been collected out of the aging balance, with the target as a red tick) and DSO.
 - **Dark mode**: the moon / sun button; the choice is remembered in your browser.
 
   ![Dark mode](images/09-dark-mode-collection.png)
@@ -42,17 +42,17 @@ The firm's leadership: the COO and the heads of Tax & Audit, Accounting, Busines
 
 ![Billing tab](images/01-billing-overview.png)
 
-- **MTD and YTD cards** for Billing, Recurring and NewNew. Each shows the difference from budget and from last year.
-- **Actual Billing YTD by Team**: a stacked bar per team, split into NewNew and Recurring. With the AE Team chip on, it shows the same split by entity instead.
-- **NewNew / Recurring donut**: the mix for the selected period.
+- **MTD and YTD cards** for Billing, Recurring and New Business. Each shows the difference from budget and from last year.
+- **Actual Billing YTD by Team**: a stacked bar per team, split into New Business and Recurring. With the Shared Team chip on, it shows the same split by entity instead.
+- **New Business / Recurring donut**: the mix for the selected period.
 - **Weekly bars**: one bar per week (Friday to Thursday), scrollable, opening on the latest week.
 - **Cross-filtering**: click a team, a donut slice or a week, and every other panel follows. A ✕ badge marks each panel's active filter; *Clear all filters* resets them.
 
-![Billing by team, NewNew / Recurring split and weekly bars](images/02-billing-by-team.png)
+![Billing by team, New Business / Recurring split and weekly bars](images/02-billing-by-team.png)
 
-With only the *AE Team* chip on, the team chart turns into billing by entity:
+With only the *Shared Team* chip on, the team chart turns into billing by entity:
 
-![AE Team by entity](images/06-ae-team-by-entity.png)
+![Shared Team by entity](images/06-shared-team-by-entity.png)
 
 ### Collection
 
@@ -110,10 +110,10 @@ A side panel on every tab. You can move it, dock it or minimise it.
 | Metric | Definition |
 |---|---|
 | Actual billing | Net of invoices and credit notes. Other Income (account 700…) is excluded for SME and included for Tax Advisory. |
-| NewNew | Billing on a quoted engagement: a quote reference, or a quote with amount still to bill. |
-| Recurring | Billing that is not NewNew. |
-| Entity YTD NewNew | The quote register's *Billed* figure, so it ties to the Billed gauge. |
-| Budget | The operation scenario, NewNew + Recurring. YTD budget counts whole months up to the as-of month. |
+| New Business | Billing on a quoted engagement: a quote reference, or a quote with amount still to bill. |
+| Recurring | Billing that is not New Business. |
+| Entity YTD New Business | The quote register's *Billed* figure, so it ties to the Billed gauge. |
+| Budget | The operation scenario, New Business + Recurring. YTD budget counts whole months up to the as-of month. |
 | Banner % | YTD actual ÷ YTD budget. *Short by* = budget − actual. |
 | Quote valid | Sum of this year's contract values. |
 | Billed gauge | Billed ÷ contract value, over quotes with a contract value. |

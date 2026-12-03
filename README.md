@@ -1,7 +1,7 @@
 # CoE Dashboard: billing & collection for a firm's leadership, built entirely inside Microsoft 365 and Azure
 
 The leadership of a Malaysian accounting and advisory firm uses it to see whether billing is on budget, which debtors need chasing, and what was agreed about each one. It replaced a 17-page Power BI report.
-In use since July 2026 by the firm's COO and the heads of Tax & Audit, Accounting, Business Advisory and Company Secretarial.
+In use since July 2026 by the firm's leadership team.
 
 Building the charts was the easy part. This page explains **how the pieces fit together**, and why each was chosen: where the data lives, who can see it, what it costs to run, and how a comment made in a meeting turns into a follow-up that actually happens.
 
@@ -56,7 +56,7 @@ https://github.com/user-attachments/assets/e8a4dd94-f119-4691-9fa4-b61826bb831b
 
 ### What it shows
 
-- **Billing:** are we on budget this month and this year, compared with last year? Is the growth coming from new engagements ("NewNew") or from existing clients ("Recurring")?
+- **Billing:** are we on budget this month and this year, compared with last year? Is the growth coming from new engagements ("New Business") or from existing clients ("Recurring")?
 - **Collection:** how long have clients owed us money, which teams and clients have the oldest balances, and which have been passed to a collector or written down?
 - **Billing (TA) and Collection (TA):** the same two questions for the Tax Advisory practice, which has its own budget and its own clients.
 - **Comment board:** on every tab, what was decided, what happens next and who follows up.
@@ -78,7 +78,7 @@ https://github.com/user-attachments/assets/e8a4dd94-f119-4691-9fa4-b61826bb831b
 <table>
 <tr>
 <td width="50%"><b>Filter by company and month</b>: every figure on the page follows<br><img src="docs/images/04-filter-entities-and-months.png" alt="Filtered by company and month"></td>
-<td width="50%"><b>Click a chart to filter everything</b>: one click on “NewNew” and every chart shows only new work; the ✕ clears it<br><img src="docs/images/11-click-to-filter.png" alt="Click a chart to filter"></td>
+<td width="50%"><b>Click a chart to filter everything</b>: one click on “New Business” and every chart shows only new work; the ✕ clears it<br><img src="docs/images/11-click-to-filter.png" alt="Click a chart to filter"></td>
 </tr>
 <tr>
 <td width="50%"><b>Drill down to the invoice</b>: company, then team, then client, then the invoices themselves<br><img src="docs/images/12-drill-to-invoice.png" alt="Drill down to the invoice"></td>
@@ -129,7 +129,7 @@ All Microsoft, all inside the firm's own setup:
 
 | | |
 |---|---|
-| Used by | the COO and four heads of department |
+| Used by | the firm's leadership team |
 | Spreadsheets read | about 30, never changed |
 | Refresh | about 20 seconds, on request and every Saturday |
 | Accuracy at go-live | 150 of 150 figures matched the old report |

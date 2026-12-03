@@ -35,7 +35,7 @@ The third is **where it may live: inside the firm's own Microsoft tenant.** The 
 | Tax Advisory quote report | accepted task amounts | Graph | on demand + weekly | optional: the refresh carries on without it |
 | Daily collection report | summary per entity / team (collected, target, under target, aging balance) and a per-collection record | Graph | Finance updates it daily | targets exist for the current month only |
 | Debtor aging | invoice-level balances, aging days and month, grouping (e.g. passed to collector) | Graph | monthly | |
-| Entity master and budgets | entity list; budget by team × month × NewNew / Recurring × scenario | Graph | when Finance changes them | |
+| Entity master and budgets | entity list; budget by team × month × New Business / Recurring × scenario | Graph | when Finance changes them | |
 
 The engine reads with an app-only, read-only Graph permission scoped to the sites it needs. A missing *required* source fails the refresh loudly; an optional one is skipped and logged.
 
@@ -46,7 +46,7 @@ The engine reads with an app-only, read-only Graph permission scoped to the site
 | Extract | Eight parallel Graph downloads to a temp folder; each workbook and sheet is read once | the run sees one consistent set of files |
 | Clean | keep invoices and credit notes; drop excluded contacts and staff secondments; apply the team whitelist (dropped blank-team rows are logged, not silent) | no row disappears without a trace |
 | Classify | account code 700… = Other Income, "CN" in the number = credit note, else Revenue; 65 ordered text rules assign the service line | one rule set, in code, instead of hand-coded report overrides |
-| Combine | join invoices to the quote register; label NewNew / Recurring; weeks run Friday to Thursday | NewNew ties to the quote register's Billed figure |
+| Combine | join invoices to the quote register; label New Business / Recurring; weeks run Friday to Thursday | New Business ties to the quote register's Billed figure |
 | Cut | one as-of date for every window: the latest invoice that is not in the future | MTD, YTD, weeks and last year always describe the same day |
 | Store | upload the curated files in parallel with no-store caching, then a `status.json` stamp | the stamp is written last, so it never claims data that isn't there |
 
@@ -101,7 +101,7 @@ Mail is sent through Microsoft Graph (`Mail.Send`). An **Exchange application ac
 ## 7. Data model & definitions
 
 - **Actual billing** = net of Revenue + credit notes. Other Income is excluded for SME, included for Tax Advisory.
-- **NewNew** = billing on a quoted engagement (quote reference, or the quote still has amount to bill). **Recurring** = the rest.
+- **New Business** = billing on a quoted engagement (quote reference, or the quote still has amount to bill). **Recurring** = the rest.
 - **Budget** = the operation scenario; YTD budget counts whole months up to the as-of month.
 - **Collection %** = collected ÷ target. **Under target %** = under ÷ target.
 - **DSO** = aging balance ÷ rolling 12-month revenue × active days (at most 365).
@@ -145,7 +145,7 @@ There is deliberately no hourly or daily timer: the data refreshes when someone 
 
 1. **Match the old report first.** Power BI visuals were exported and diffed row by row against the new engine with a reconciliation script (keys plus tolerance). The `.pbix` model, its Power Query steps and its DAX measures were read to find every rule.
 2. **Result before go-live**: 150 / 150 figures across 4 tabs and 7 entity views; per-entity monthly billing tied to the ringgit; an independent rebuild from raw June workbooks matched 56 / 56.
-3. **What the reconciliation found**, in the old report and in early versions of the new one: rows with blank grouping keys silently dropped; rows with no branch dropped (about a tenfold under-count for one view); account codes misaligned with invoices after a filter; a DSO denominator that was annualised; Other Income excluded where it belonged; a headline wired to a detail measure; two hand-coded overrides that only existed in the report; a future-dated invoice moving the as-of date; credit notes tagged as NewNew.
+3. **What the reconciliation found**, in the old report and in early versions of the new one: rows with blank grouping keys silently dropped; rows with no branch dropped (about a tenfold under-count for one view); account codes misaligned with invoices after a filter; a DSO denominator that was annualised; Other Income excluded where it belonged; a headline wired to a detail measure; two hand-coded overrides that only existed in the report; a future-dated invoice moving the as-of date; credit notes tagged as New Business.
 4. **Ongoing**: a cross-file consistency check (136 checks) on live data; about 100 scripted test cases for mail, status, reminders, term windows and CSV export.
 5. **CI on every push**: Python must compile and every inline `<script>` in every page must parse, so a stray brace cannot ship green.
 
