@@ -1,4 +1,4 @@
-# CoE Dashboard: billing & collection for a firm's leadership, built entirely inside Microsoft 365 and Azure
+# Billing & Collection Dashboard: billing & collection for a firm's leadership, built entirely inside Microsoft 365 and Azure
 
 The leadership of a Malaysian accounting and advisory firm uses it to see whether billing is on budget, which debtors need chasing, and what was agreed about each one. It replaced a 17-page Power BI report.
 In use since July 2026 by the firm's leadership team.
@@ -9,13 +9,13 @@ Building the charts was the easy part. This page explains **how the pieces fit t
 
 | | |
 |---|---|
-| 🖱️ **[Try the demo](https://trisglenanne9.github.io/coe-dashboard/)** | the real dashboard with made-up data, in your browser, no login |
+| 🖱️ **[Try the demo](https://trisglenanne9.github.io/billing-collection-dashboard/)** | the real dashboard with made-up data, in your browser, no login |
 | 📘 **[User guide](docs/GUIDE.md)** | every tab, chart, filter and definition |
 | 🛠️ **[Technical architecture](docs/ARCHITECTURE.md)** | the same design in developer detail |
 
 ## How it works
 
-![How the CoE Dashboard is built: Finance's spreadsheets on SharePoint are read, never edited, by Azure Functions; figures, comments and their history are kept in private Azure Storage; leaders log in to an Azure Static Web App with their company account; reminders go out from one shared Outlook mailbox; a copy is saved to SharePoint every Saturday; everything stays inside the firm's own Microsoft 365 and Azure](docs/images/architecture-overview.svg)
+![How the Billing & Collection Dashboard is built: Finance's spreadsheets on SharePoint are read, never edited, by Azure Functions; figures, comments and their history are kept in private Azure Storage; leaders log in to an Azure Static Web App with their company account; reminders go out from one shared Outlook mailbox; a copy is saved to SharePoint every Saturday; everything stays inside the firm's own Microsoft 365 and Azure](docs/images/architecture-overview.svg)
 
 <sub>The diagram plays the story in 8 steps; the caption at the top right says what is happening. Icons: Microsoft's Azure architecture icons and the Excel, SharePoint and Outlook product icons.</sub>
 

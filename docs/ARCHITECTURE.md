@@ -14,7 +14,7 @@ The third is **where it may live: inside the firm's own Microsoft tenant.** The 
 
 ## 2. Where everything runs
 
-![How the CoE Dashboard is built](images/architecture.svg)
+![How the Billing & Collection Dashboard is built](images/architecture.svg)
 
 | Box | Service | What it does |
 |---|---|---|
