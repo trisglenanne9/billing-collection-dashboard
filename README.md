@@ -38,7 +38,7 @@ Billing and collection were reported from a 17-page Power BI file built on about
 
 ## How we know it is right
 
-- **Same logic as the old report.** Every calculation and metric was read from the Power BI report and rebuilt one for one, with the few mistakes found fixed, and now lives in one place in code. As a cross-check, 150 of 150 figures across all four tabs and seven company views matched the old report, and monthly billing per company matched to the ringgit. A second, independent rebuild from the raw June spreadsheets matched 56 of 56.
+- **Same logic as the old report.** Every calculation and metric was read from the Power BI report and rebuilt one for one, with the few mistakes found fixed, and now lives in one place in code. As a cross-check, 150 of 150 figures across all four tabs and seven company views matched the old report once its mistakes were fixed, and monthly billing per company matched to the ringgit. A second, independent rebuild from the raw June spreadsheets matched 56 of 56.
 - **Checked against itself.** 136 automatic checks confirm that every tile, chart and table agrees with the others.
 - **Checked on every change.** Every change is checked automatically before it goes live: the code has to build, every page's scripts have to load, and about 100 scripted tests cover the email, status, reminder and export logic.
 - **One cut-off date for everything.** Month to date, year to date, weekly and last-year figures are all measured to the same day, so one mistyped invoice date cannot shift the month.
