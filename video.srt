@@ -1,0 +1,113 @@
+1
+00:00:01,000 --> 00:00:04,248
+The firm's leaders followed
+what had been invoiced,
+
+2
+00:00:04,248 --> 00:00:07,560
+and who still owed money,
+in a long Power BI report.
+
+3
+00:00:07,760 --> 00:00:11,032
+Everyone who opened it
+needed a paid licence.
+
+4
+00:00:11,232 --> 00:00:13,688
+Only one computer could update it.
+
+5
+00:00:13,888 --> 00:00:16,706
+And what leaders decided
+in meetings about late
+
+6
+00:00:16,706 --> 00:00:19,464
+payers was not kept
+anywhere near the numbers.
+
+7
+00:00:20,564 --> 00:00:25,336
+The aim was to replace the report without
+changing how the reporting team works.
+
+8
+00:00:25,586 --> 00:00:27,830
+This project reads their spreadsheets
+
+9
+00:00:27,830 --> 00:00:30,922
+where they already are, without
+ever changing them.
+
+10
+00:00:31,122 --> 00:00:34,371
+It rebuilt the old Power
+BI report's own logic
+
+11
+00:00:34,371 --> 00:00:38,114
+and metrics, one for one,
+before adding anything new.
+
+12
+00:00:39,214 --> 00:00:42,126
+A new invoice is added to the spreadsheet.
+
+13
+00:00:42,326 --> 00:00:46,078
+Someone presses Refresh,
+and this month's total moves.
+
+14
+00:00:46,278 --> 00:00:48,350
+Nobody re-typed a number.
+
+15
+00:00:48,850 --> 00:00:52,794
+In the meeting, leaders write
+the decision next to the number.
+
+16
+00:00:53,694 --> 00:00:56,531
+It is hosted in the firm's
+own Microsoft cloud,
+
+17
+00:00:56,531 --> 00:00:59,126
+so no one's computer
+has to be switched on.
+
+18
+00:00:59,426 --> 00:01:03,346
+A small program collects the latest
+figures from the spreadsheets
+
+19
+00:01:03,346 --> 00:01:05,698
+and keeps them in one private database.
+
+20
+00:01:05,948 --> 00:01:07,793
+Everyone shares that database,
+
+21
+00:01:07,793 --> 00:01:11,236
+so everyone sees the same
+figures and the same comments.
+
+22
+00:01:11,486 --> 00:01:14,542
+Only people with a company
+login can open it.
+
+23
+00:01:14,842 --> 00:01:19,122
+And the person responsible gets
+an email reminder if nothing happens.
+
+24
+00:01:19,422 --> 00:01:25,406
+Nothing runs all day, so it costs almost
+nothing, and needs no Power BI licence.
