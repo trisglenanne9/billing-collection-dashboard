@@ -1,6 +1,6 @@
-# Billing & Collection Dashboard: billing & collection for a firm's leadership, built entirely inside Microsoft 365 and Azure
+# Billing & Collection Dashboard: a hosted, shared dashboard for a firm's leadership, built entirely inside Microsoft 365 and Azure
 
-The leadership of a Malaysian accounting and advisory firm uses it to see whether billing is on budget, which debtors need chasing, and what was agreed about each one. It replaced a 17-page Power BI report.
+The leadership of a Malaysian accounting and advisory firm uses it to see whether billing is on budget, which clients still owe money, and what was agreed about each one. It replaced a 17-page Power BI report.
 In use since July 2026 by the firm's leadership team.
 
 Building the charts was the easy part. This page explains **how the pieces fit together**, and why each was chosen: where the data lives, who can see it, what it costs to run, and how a comment made in a meeting turns into a follow-up that actually happens.
@@ -10,6 +10,7 @@ Building the charts was the easy part. This page explains **how the pieces fit t
 | | |
 |---|---|
 | 🖱️ **[Try the demo](https://trisglenanne9.github.io/billing-collection-dashboard/)** | the real dashboard with made-up data, in your browser, no login |
+| ▶️ **[Watch the 1:29 walkthrough](https://trisglenanne9.github.io/billing-collection-dashboard/video.mp4)** | the problem, the approach, then how it is built, with voiceover and captions |
 | 📘 **[User guide](docs/GUIDE.md)** | every tab, chart, filter and definition |
 | 🛠️ **[Technical architecture](docs/ARCHITECTURE.md)** | the same design in developer detail |
 
@@ -28,17 +29,18 @@ Billing and collection were reported from a 17-page Power BI file built on about
 | Choice | Why it matters |
 |---|---|
 | **Leave Finance's spreadsheets where they are** | Finance keeps working exactly as before. Nobody re-types data, and there is no second copy to keep in step. The dashboard only ever *reads* the files. |
-| **Build on Microsoft 365 and Azure, which the firm already has** | People sign in with the company login they already use, and no new vendor holds the firm's data. |
-| **Pay only when it is used** | Nothing runs all day waiting. The system wakes up when someone opens it or presses Refresh, so the running cost is close to RM 0 a month, with no Power BI licences. |
-| **Keep the data locked away** | The store holding the figures has no public door. Each screen gets a one-hour pass to read only the figures it needs, and only company accounts can log in. |
-| **Turn comments into action items** | A decision sits right next to the number it is about, with an owner and an Open / Closed status. Nothing is forgotten between meetings. |
+| **Build on Microsoft 365 and Azure, which the firm already has** | It is hosted online inside the firm's own Microsoft setup, so no one's computer has to be switched on to run it. People sign in with the company login they already use, and no new vendor holds the firm's data. |
+| **Pay only when it is used** | Nothing runs all day waiting. The figures are collected from the spreadsheets when someone presses Refresh (about 20 seconds) and automatically every Saturday. Opening the page loads the latest collected figures and shows when they were collected. So the running cost is close to RM 0 a month, with no Power BI licences. |
+| **Keep the data locked away** | The store holding the figures has no public door. Each screen gets a one-hour pass to read only the figures it needs, and only company accounts can log in; anyone else is turned away. |
+| **Turn comments into action items** | A decision sits right next to the number it is about, with an owner and an Open / Closed status. Everyone signed in sees the same board, because the comments live in one shared private store, so nothing is forgotten between meetings. |
 | **Chase quiet items automatically** | If an open item has no update for 6 days, its owner gets one email listing it, then another every 3 days until it is updated or closed. Emails come from one shared company mailbox approved by IT, and only go to company addresses. |
 | **Keep a record** | Nothing in the comment history is ever deleted, and every Saturday a frozen copy of the whole dashboard is saved to SharePoint. |
 
-## How we know the numbers are right
+## How we know it is right
 
-- **Matched the old report before go-live.** 150 of 150 figures across all four tabs and seven company views matched the Power BI report, and monthly billing per company matched to the ringgit. A second, independent rebuild from the raw June spreadsheets matched 56 of 56.
+- **Same logic as the old report.** Every calculation and metric was read from the Power BI report and rebuilt one for one, with the few mistakes found fixed, and now lives in one place in code. As a cross-check, 150 of 150 figures across all four tabs and seven company views matched the old report, and monthly billing per company matched to the ringgit. A second, independent rebuild from the raw June spreadsheets matched 56 of 56.
 - **Checked against itself.** 136 automatic checks confirm that every tile, chart and table agrees with the others.
+- **Checked on every change.** Every change is checked automatically before it goes live: the code has to build, every page's scripts have to load, and about 100 scripted tests cover the email, status, reminder and export logic.
 - **One cut-off date for everything.** Month to date, year to date, weekly and last-year figures are all measured to the same day, so one mistyped invoice date cannot shift the month.
 - **Shows its age.** The page shows when the figures were last collected. If a refresh fails, the previous figures stay on screen and the person who pressed Refresh is told why.
 
@@ -49,6 +51,9 @@ Billing and collection were reported from a 17-page Power BI file built on about
 [![Cover: How a long report became a shared, hosted dashboard. Click to watch the 1:29 walkthrough.](docs/images/video-cover.png)](https://trisglenanne9.github.io/billing-collection-dashboard/video.mp4)
 
 🎬 **[Watch the 1:29 walkthrough](https://trisglenanne9.github.io/billing-collection-dashboard/video.mp4)** (narrated, with captions): the problem, the approach, then how it is built: hosted in the firm's own Microsoft cloud, one shared private database, company login only. Every number is made up.
+
+<details>
+<summary><b>See the dashboard in pictures</b> (what each tab shows, 14 screenshots)</summary>
 
 ### What it shows
 
@@ -65,7 +70,7 @@ Billing and collection were reported from a 17-page Power BI file built on about
 <td width="50%"><b>New versus recurring work</b>: by team, and week by week<br><img src="docs/images/02-billing-by-team.png" alt="New versus recurring work"></td>
 </tr>
 <tr>
-<td colspan="2"><b>Who owes us, and for how long</b>: the debtor book by age and by business unit<br><img src="docs/images/03-collection-aging.png" alt="Debtor aging"></td>
+<td colspan="2"><b>Who owes us, and for how long</b>: everything clients owe, by age and by business unit<br><img src="docs/images/03-collection-aging.png" alt="Debtor aging"></td>
 </tr>
 </table>
 
@@ -107,6 +112,8 @@ Billing and collection were reported from a 17-page Power BI file built on about
 </tr>
 </table>
 
+</details>
+
 ## What it is built with
 
 All Microsoft, all inside the firm's own setup:
@@ -128,7 +135,7 @@ All Microsoft, all inside the firm's own setup:
 | Used by | the firm's leadership team |
 | Spreadsheets read | about 30, never changed |
 | Refresh | about 20 seconds, on request and every Saturday |
-| Accuracy at go-live | 150 of 150 figures matched the old report |
+| Old report's logic | rebuilt one for one, with the few mistakes found fixed (150 of 150 figures matched at go-live) |
 | Running cost | close to RM 0 a month; no Power BI licences |
 | In use since | July 2026 |
 
