@@ -144,7 +144,7 @@ There is deliberately no hourly or daily timer: the data refreshes when someone 
 ## 12. How accuracy is checked
 
 1. **Match the old report first.** Power BI visuals were exported and diffed row by row against the new engine with a reconciliation script (keys plus tolerance). The `.pbix` model, its Power Query steps and its DAX measures were read to find every rule.
-2. **Result before go-live**: 150 / 150 figures across 4 tabs and 7 entity views; per-entity monthly billing tied to the ringgit; an independent rebuild from raw June workbooks matched 56 / 56.
+2. **Result before go-live**: 150 / 150 figures across 4 tabs and 7 entity views matched the old report once its mistakes were fixed; per-entity monthly billing tied to the ringgit; an independent rebuild from raw June workbooks matched 56 / 56.
 3. **What the reconciliation found**, in the old report and in early versions of the new one: rows with blank grouping keys silently dropped; rows with no branch dropped (about a tenfold under-count for one view); account codes misaligned with invoices after a filter; a DSO denominator that was annualised; Other Income excluded where it belonged; a headline wired to a detail measure; two hand-coded overrides that only existed in the report; a future-dated invoice moving the as-of date; credit notes tagged as New Business.
 4. **Ongoing**: a cross-file consistency check (136 checks) on live data; about 100 scripted test cases for mail, status, reminders, term windows and CSV export.
 5. **CI on every push**: Python must compile and every inline `<script>` in every page must parse, so a stray brace cannot ship green.
