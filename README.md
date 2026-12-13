@@ -46,13 +46,9 @@ Billing and collection were reported from a 17-page Power BI file built on about
 
 ![Picking companies and clicking a donut slice: every chart follows](docs/images/demo.gif)
 
-**Two-minute walkthrough**, narrated and captioned (turn the sound on): where the data comes from, a live refresh from Excel, then the dashboard itself.
+[![Cover: How a long report became a shared, hosted dashboard. Click to watch the 1:29 walkthrough.](docs/images/video-cover.png)](https://trisglenanne9.github.io/billing-collection-dashboard/video.mp4)
 
-
-
-https://github.com/user-attachments/assets/e8a4dd94-f119-4691-9fa4-b61826bb831b
-
-
+🎬 **[Watch the 1:29 walkthrough](https://trisglenanne9.github.io/billing-collection-dashboard/video.mp4)** (narrated, with captions): the problem, the approach, then how it is built: hosted in the firm's own Microsoft cloud, one shared private database, company login only. Every number is made up.
 
 ### What it shows
 
