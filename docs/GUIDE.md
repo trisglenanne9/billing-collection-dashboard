@@ -1,6 +1,6 @@
 # User guide
 
-> All names, figures and screenshots in this repository are made up. The demo uses five fictional entities (Contoso & Co, Contoso Cloud, Contoso Tax, Contoso CoE, Contoso Services) and fictional clients.
+> All names, figures and screenshots in this repository are made up. The demo uses five fictional entities (Contoso & Co, Contoso Cloud, Contoso Tax, Contoso Consulting, Contoso Services) and fictional clients.
 
 ## 1. Who uses it and for what
 
